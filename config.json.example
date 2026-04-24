@@ -1,0 +1,4 @@
+{
+  "client_id": "YOUR_AZURE_APP_CLIENT_ID",
+  "tenant_id": "YOUR_TENANT_ID_OR_common"
+}
